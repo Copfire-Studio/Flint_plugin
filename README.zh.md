@@ -2,6 +2,9 @@
 
 [English](README.md) | 中文 | [日本語](README.ja.md)
 
+> **Copfire Studio 工作室 · 双平台托管**：本仓库为 Flint_plugin，GitHub（当前）· [Gitee](https://gitee.com/Copfire-Studio/Flint_plugin)。主项目 Flint-agent：[GitHub](https://github.com/Copfire-Studio/Flint-agent) · [Gitee](https://gitee.com/Copfire-Studio/Flint-agent)。
+
+
 **Flint 官方插件生态仓库**（MIT）。这里放 Flint 插件规范、插件市场索引 `index.json` 和官方示例插件；Flint 应用里的插件市场直接读取本仓库的 [`index.json`](index.json)，并按索引从本仓库拉取插件文件。
 
 - 插件市场索引：`https://raw.githubusercontent.com/Copfire-Studio/Flint_plugin/main/index.json`

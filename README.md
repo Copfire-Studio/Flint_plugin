@@ -2,6 +2,9 @@
 
 [English]() | [中文](README.zh.md) | [日本語](README.ja.md)
 
+> **Copfire Studio · dual-platform hosting**: this is Flint_plugin on GitHub · [Gitee](https://gitee.com/Copfire-Studio/Flint_plugin). Main project Flint-agent: [GitHub](https://github.com/Copfire-Studio/Flint-agent) · [Gitee](https://gitee.com/Copfire-Studio/Flint-agent).
+
+
 **Flint's official plugin ecosystem repository** (PolyForm Noncommercial 1.0.0). It hosts the plugin spec, the plugin market index `index.json` and official example plugins. The plugin market inside the Flint app reads [`index.json`](index.json) from this repository and installs plugin files straight from here.
 
 - Market index: `https://raw.githubusercontent.com/Copfire-Studio/Flint_plugin/main/index.json`

@@ -2,6 +2,9 @@
 
 [English](README.md) | [中文](README.zh.md) | 日本語
 
+> **Copfire Studio · 2 プラットフォームでホスティング**：Flint_plugin（GitHub）· [Gitee](https://gitee.com/Copfire-Studio/Flint_plugin)。本体 Flint-agent：[GitHub](https://github.com/Copfire-Studio/Flint-agent) · [Gitee](https://gitee.com/Copfire-Studio/Flint-agent)。
+
+
 **Flint 公式プラグインエコシステムリポジトリ**（PolyForm Noncommercial 1.0.0）。プラグイン仕様、マーケットインデックス `index.json`、公式サンプルプラグインを管理します。Flint アプリのプラグインマーケットはこのリポジトリの [`index.json`](index.json) を読み、リポジトリからファイルを取得してインストールします。
 
 - マーケットインデックス: `https://raw.githubusercontent.com/Copfire-Studio/Flint_plugin/main/index.json`
