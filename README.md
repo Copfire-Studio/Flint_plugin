@@ -120,8 +120,6 @@ export function apply(ctx) {
 | `tool/call` | `{ name, args }` 调用工具前 |
 | `tool/result` | `{ name, result }` 工具返回后 |
 | `message` | `{ role, content }` 新消息写入对话 |
-| `message/send` | `{ text }` 用户发送消息 |
-| `message/receive` | `{ content }` 助手回复完成 |
 
 ### 运行环境
 | API | 说明 |
