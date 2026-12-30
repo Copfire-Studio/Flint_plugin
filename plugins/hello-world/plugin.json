@@ -5,7 +5,8 @@
   "version": "0.1.0",
   "description": {
     "zh": "示例插件：注册一个 hello 工具和一个 /hello 命令",
-    "en": "Example plugin: registers a hello tool and a /hello command"
+    "en": "Example plugin: registers a hello tool and a /hello command",
+    "ja": "サンプルプラグイン：hello ツールと /hello コマンドを登録します"
   },
   "category": "tool",
   "runtime": "node",

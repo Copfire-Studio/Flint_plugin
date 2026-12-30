@@ -33,13 +33,17 @@
       "type": "object",
       "required": [
         "zh",
-        "en"
+        "en",
+        "ja"
       ],
       "properties": {
         "zh": {
           "type": "string"
         },
         "en": {
+          "type": "string"
+        },
+        "ja": {
           "type": "string"
         }
       }

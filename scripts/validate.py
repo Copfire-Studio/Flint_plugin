@@ -46,8 +46,8 @@ def main():
         if m.get("runtime", "node") != "node":
             errors.append("%s: runtime 只支持 node" % d)
         desc = m.get("description") or {}
-        if not (isinstance(desc, dict) and desc.get("zh") and desc.get("en")):
-            errors.append("%s: description 需要同时有 zh 和 en" % d)
+        if not (isinstance(desc, dict) and desc.get("zh") and desc.get("en") and desc.get("ja")):
+            errors.append("%s: description 需要同时有 zh / en / ja" % d)
         entry = m.get("entry", "index.js")
         if not os.path.isfile(os.path.join(pdir, entry)):
             errors.append("%s: 入口文件不存在: %s" % (d, entry))
