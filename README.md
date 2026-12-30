@@ -39,7 +39,7 @@ Flint_plugin/
   "name": "@flint-plugin/hello",
   "title": "Hello World",
   "version": "0.1.0",
-  "description": { "zh": "示例插件", "en": "Example plugin", "ja": "サンプルプラグイン" },
+  "description": { "zh": "示例插件", "en": "Example plugin" },
   "category": "tool",
   "runtime": "node",
   "entry": "index.js",
@@ -53,7 +53,7 @@ Flint_plugin/
 }
 ```
 
-Required fields: `id`, `name`, `title`, `version`, `description` (must include `zh`, `en` and `ja`), `category` (`tool`/`automation`/`qq`/`data`/`integration`/`other`), `entry`, `apis`. Optional: `runtime` (only `node`), `author`, `license`, `homepage` (must point at this repo's plugin directory), `tools`, `commands`, `config`.
+Required fields: `id`, `name`, `title`, `version`, `description` (must include `zh` and `en`), `category` (`tool`/`automation`/`qq`/`data`/`integration`/`other`), `entry`, `apis`. Optional: `runtime` (only `node`), `author`, `license`, `homepage` (must point at this repo's plugin directory), `tools`, `commands`, `config`.
 
 ## Entry
 
