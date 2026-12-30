@@ -1,0 +1,29 @@
+{
+  "id": "flint-plugin-hello",
+  "name": "@flint-plugin/hello",
+  "title": "Hello World",
+  "version": "0.1.0",
+  "description": {
+    "zh": "示例插件：注册一个 hello 工具和一个 /hello 命令",
+    "en": "Example plugin: registers a hello tool and a /hello command"
+  },
+  "category": "tool",
+  "runtime": "node",
+  "entry": "index.js",
+  "author": "Copfire Studio",
+  "license": "MIT",
+  "homepage": "https://github.com/Copfire-Studio/Flint_plugin/tree/main/plugins/hello-world",
+  "apis": [
+    "ctx.tools.register",
+    "ctx.command"
+  ],
+  "tools": [
+    "hello"
+  ],
+  "commands": [
+    "hello"
+  ],
+  "config": {
+    "defaultName": "世界"
+  }
+}

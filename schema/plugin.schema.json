@@ -1,0 +1,103 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Flint Plugin Manifest (plugin.json)",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "title",
+    "version",
+    "description",
+    "category",
+    "entry",
+    "apis"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{1,63}$",
+      "description": "全局唯一插件 ID，小写字母数字 ._-"
+    },
+    "name": {
+      "type": "string",
+      "description": "包名（@scope/name 或 name），市场与安装目录标识"
+    },
+    "title": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?$"
+    },
+    "description": {
+      "type": "object",
+      "required": [
+        "zh",
+        "en"
+      ],
+      "properties": {
+        "zh": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "tool",
+        "automation",
+        "qq",
+        "data",
+        "integration",
+        "other"
+      ]
+    },
+    "runtime": {
+      "type": "string",
+      "enum": [
+        "node"
+      ],
+      "default": "node"
+    },
+    "entry": {
+      "type": "string",
+      "description": "入口 JS 文件（相对插件目录）"
+    },
+    "author": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string",
+      "default": "MIT"
+    },
+    "homepage": {
+      "type": "string"
+    },
+    "apis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "用到的扩展点，校验时对照白名单"
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "config": {
+      "type": "object",
+      "description": "默认配置对象，运行时通过 ctx.config 读取"
+    }
+  }
+}
