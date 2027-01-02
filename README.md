@@ -79,6 +79,7 @@ export function apply(ctx) {
 - Capabilities: `ctx.tools.register({name, description, parameters, execute})`, `ctx.command(name, desc, fn({text,args}))`, `ctx.prompt(text | () => string)` (system prompt fragment), `ctx.storage` (`get/set/delete/keys`, persisted under `/root/.flint/data/<plugin>/storage.json`)
 - Services & composition: `ctx.service(name, impl)` / `ctx.provide`, `ctx.get(name)`, `ctx.plugin(fn | {apply} | moduleName, config)`, `ctx.effect(fn)`, `ctx.dispose(fn)`
 - Events: `ctx.on(event, fn)` / `ctx.once`, `ctx.emit`; app events: `turn/start`, `tool/call`, `tool/result`, `message`
+- UI extension points: `ctx.ui.settings({id,title,description,items})` adds a plugin settings page under Settings → Plugin settings (`items`: `switch / text / number / select(options) / button`, values stored in `ctx.storage`, changes emit `settings/change`); `ctx.ui.messageActions.register({id,title,run(args)})` adds an entry to the chat message long-press menu
 - Runtime: `ctx.logger`, `ctx.config` / `ctx.set`, `ctx.timer`, `ctx.inject/using/scope/isolate` (compat, no-op)
 - Full Node API, npm packages, ESM and CommonJS are available (declare dependencies in `package.json`)
 - Not supported: UI extensions (`ctx.slots` / `ctx.client` / `ctx.render` — rejected by the validator), Electron/desktop APIs, native addons (`.node`, node-gyp)

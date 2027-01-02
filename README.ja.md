@@ -57,6 +57,7 @@ export function apply(ctx) {
 - 機能登録: `ctx.tools.register({name, description, parameters, execute})`、`ctx.command(name, desc, fn({text,args}))`、`ctx.prompt(text | () => string)`（システムプロンプト断片）、`ctx.storage`（`get/set/delete/keys`、`/root/.flint/data/<plugin>/storage.json` に保存）
 - サービスと組み合わせ: `ctx.service(name, impl)` / `ctx.provide`、`ctx.get(name)`、`ctx.plugin(fn | {apply} | モジュール名, config)`、`ctx.effect(fn)`、`ctx.dispose(fn)`
 - イベント: `ctx.on(event, fn)` / `ctx.once`、`ctx.emit`；アプリイベント: `turn/start`、`tool/call`、`tool/result`、`message`
+- UI 拡張ポイント：`ctx.ui.settings(...)` で「設定 → プラグイン設定」に設定ページを追加、`ctx.ui.messageActions.register(...)` でメッセージ長押しメニューに項目を追加
 - ランタイム: `ctx.logger`、`ctx.config` / `ctx.set`、`ctx.timer`、`ctx.inject/using/scope/isolate`（互換の空実装）
 - 実際の Node API・npm パッケージ・ESM・CommonJS が利用可能（依存は `package.json` に記述）
 - 非対応：UI 拡張（`ctx.slots` / `ctx.client` / `ctx.render`、検証でエラー）、Electron/デスクトップ API、ネイティブ addon（`.node`、node-gyp）

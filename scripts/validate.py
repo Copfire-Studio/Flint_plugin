@@ -11,6 +11,7 @@ ALLOWED_APIS = {
     "ctx.service", "ctx.provide", "ctx.get", "ctx.plugin",
     "ctx.effect", "ctx.dispose", "ctx.inject", "ctx.using", "ctx.scope", "ctx.isolate",
     "ctx.logger", "ctx.config", "ctx.set", "ctx.prompt", "ctx.storage", "ctx.timer",
+    "ctx.ui.settings", "ctx.ui.messageActions",
 }
 UNSUPPORTED_APIS = {"ctx.slots", "ctx.client", "ctx.render"}  # 界面类，Flint Android 端不支持
 REQUIRED = ["id", "name", "title", "version", "description", "category", "entry", "apis"]

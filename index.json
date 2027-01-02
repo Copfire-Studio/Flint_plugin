@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "plugins": [
     {
       "id": "flint-plugin-hello",
@@ -29,6 +29,59 @@
       ],
       "commands": [
         "hello"
+      ],
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "flint-plugin-showcase",
+      "name": "@flint-plugin/showcase",
+      "title": "Showcase",
+      "version": "0.1.0",
+      "description": {
+        "zh": "综合示例插件：演示 Flint Plugin API v1 全部扩展点（工具、命令、提示词、存储、服务、子插件、事件、界面设置与消息长按操作）",
+        "en": "Comprehensive example plugin demonstrating every Flint Plugin API v1 extension point (tools, commands, prompt, storage, services, sub-plugins, events, UI settings and message actions)"
+      },
+      "metadata": {
+        "category": "tool",
+        "runtime": "node",
+        "author": "Copfire Studio",
+        "license": "MIT"
+      },
+      "homepage": "https://github.com/Copfire-Studio/Flint_plugin/tree/main/plugins/showcase",
+      "path": "plugins/showcase",
+      "entry": "index.js",
+      "apis": [
+        "ctx.tools.register",
+        "ctx.command",
+        "ctx.prompt",
+        "ctx.storage",
+        "ctx.service",
+        "ctx.get",
+        "ctx.plugin",
+        "ctx.effect",
+        "ctx.dispose",
+        "ctx.on",
+        "ctx.once",
+        "ctx.emit",
+        "ctx.logger",
+        "ctx.config",
+        "ctx.ui.settings",
+        "ctx.ui.messageActions"
+      ],
+      "tools": [
+        "showcase_info",
+        "showcase_sub"
+      ],
+      "commands": [
+        "showcase"
       ],
       "files": [
         "index.js",
