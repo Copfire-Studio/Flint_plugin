@@ -126,6 +126,12 @@ export function apply(ctx) {
 | `tool/result` | `{ name, result }` 工具返回后 |
 | `message` | `{ role, content }` 新消息写入对话 |
 
+### 界面扩展
+| API | 说明 |
+|---|---|
+| `ctx.ui.settings(page)` | 向「设置 → 插件设置」添加插件设置页：`{ id, title, description, items }`，`items` 支持 `switch / text / number / select(options) / button`，值存 `ctx.storage`，修改触发 `settings/change` 事件 |
+| `ctx.ui.messageActions.register(def)` | 向聊天消息长按菜单添加操作项：`{ id, title, run(args) }`，`run` 可 async，返回文本会提示给用户 |
+
 ### 运行环境
 | API | 说明 |
 |---|---|
